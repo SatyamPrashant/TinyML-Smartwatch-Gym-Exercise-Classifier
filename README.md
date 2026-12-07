@@ -8,7 +8,7 @@
 An **Edge AI (TinyML) + IoT Smartwatch Prototype** built on the **Waveshare ESP32-S3-Touch-AMOLED-2.06**.  
 Classifies 5 gym activities (`jumping_jacks`, `bicep_curls`, `shoulder_press`, `squats`, `rest`) in real time directly on the wrist using a pure C++ 1D-CNN, and pairs over Bluetooth Low Energy (BLE) with two Python companion modes: a **Real-Time Bluetooth Speaker Announcer** and a **Flask AI Workout Planner Web App**.
 
-**Authors:** Ashutosh Yadav (`26CS4119`) & Satyam Prashant (`26CS4110`)  
+**Author:** Satyam Prashant (`26CS4119`)  
 **Institution:** M.Tech CSE, NIT Durgapur (IoT Prototype 2026–2027)
 
 ---
