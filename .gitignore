@@ -1,0 +1,7 @@
+# Ignore OS/editor clutter and temporary zip archives
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+ml_training/dataset_clean.zip
